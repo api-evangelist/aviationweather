@@ -87,10 +87,12 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Aviation Weather Center Agentic Access](https://apis.io/agentic-access/aviationweather/aviationweather-agentic-access/)
 
-#### JSON Schema (10)
+#### JSON Schema (19)
 
 The data models the API reads and writes.
 
+- [AirSigmetGeoJSON](https://apis.io/schemas/aviationweather/aviationweather-air-sigmet-geo-json/)
+- [AirSigmetJSON](https://apis.io/schemas/aviationweather/aviationweather-air-sigmet-json/)
 - [AviationWeather AIRMET](https://apis.io/schemas/aviationweather/aviationweather-airmet/)
 - [AviationWeather Airport Info](https://apis.io/schemas/aviationweather/aviationweather-airport/)
 - [AviationWeather Domestic SIGMET](https://apis.io/schemas/aviationweather/aviationweather-airsigmet/)
@@ -98,8 +100,15 @@ The data models the API reads and writes.
 - [AviationWeather Graphical AIRMET (G-AIRMET)](https://apis.io/schemas/aviationweather/aviationweather-gairmet/)
 - [AviationWeather International SIGMET](https://apis.io/schemas/aviationweather/aviationweather-isigmet/)
 - [AviationWeather METAR Observation](https://apis.io/schemas/aviationweather/aviationweather-metar/)
+- [METARXML](https://apis.io/schemas/aviationweather/aviationweather-metarxml/)
 - [AviationWeather Pilot Report (PIREP/AIREP)](https://apis.io/schemas/aviationweather/aviationweather-pirep/)
+- [PIREPGeoJSON](https://apis.io/schemas/aviationweather/aviationweather-pirepgeo-json/)
+- [PIREPJSON](https://apis.io/schemas/aviationweather/aviationweather-pirepjson/)
+- [PIREPXML](https://apis.io/schemas/aviationweather/aviationweather-pirepxml/)
 - [AviationWeather Station Info](https://apis.io/schemas/aviationweather/aviationweather-station/)
+- [StationInfoGeoJSON](https://apis.io/schemas/aviationweather/aviationweather-station-info-geo-json/)
+- [StationInfoJSON](https://apis.io/schemas/aviationweather/aviationweather-station-info-json/)
+- [StationInfoXML](https://apis.io/schemas/aviationweather/aviationweather-station-info-xml/)
 - [AviationWeather Terminal Aerodrome Forecast (TAF)](https://apis.io/schemas/aviationweather/aviationweather-taf/)
 
 #### JSON Structure (10)
@@ -191,18 +200,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 34.9** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 37.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 65.3 |
+| Discoverability | 66.1 |
+| Contract quality | 80.8 |
 | Contract governance | 27.3 |
-| Operational transparency | 7.9 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 21.1 |
+| Access clarity | 23.4 |
 
-**Agent readiness 21.8** — agent-aware
+**Agent readiness 30.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -212,8 +221,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | na |
-| Error Semantics | — |
-| OpenAPI Examples | partial |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -227,8 +236,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 18.6** — Government & Public Sector
+**Regulatory alignment 12.7** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aviationweather/](https://apis.io/providers/aviationweather/).
 
