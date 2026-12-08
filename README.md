@@ -85,7 +85,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Aviationweather Agentic Access](https://apis.io/agentic-access/aviationweather/aviationweather-agentic-access/)
+- [Aviation Weather Center Agentic Access](https://apis.io/agentic-access/aviationweather/aviationweather-agentic-access/)
 
 #### JSON Schema (10)
 
@@ -106,16 +106,16 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Aviationweather Airmet Structure](https://apis.io/json-structure/aviationweather/aviationweather-airmet-structure/)
-- [Aviationweather Airport Structure](https://apis.io/json-structure/aviationweather/aviationweather-airport-structure/)
-- [Aviationweather Airsigmet Structure](https://apis.io/json-structure/aviationweather/aviationweather-airsigmet-structure/)
-- [Aviationweather Cwa Structure](https://apis.io/json-structure/aviationweather/aviationweather-cwa-structure/)
-- [Aviationweather Gairmet Structure](https://apis.io/json-structure/aviationweather/aviationweather-gairmet-structure/)
-- [Aviationweather Isigmet Structure](https://apis.io/json-structure/aviationweather/aviationweather-isigmet-structure/)
-- [Aviationweather Metar Structure](https://apis.io/json-structure/aviationweather/aviationweather-metar-structure/)
-- [Aviationweather Pirep Structure](https://apis.io/json-structure/aviationweather/aviationweather-pirep-structure/)
-- [Aviationweather Station Structure](https://apis.io/json-structure/aviationweather/aviationweather-station-structure/)
-- [Aviationweather Taf Structure](https://apis.io/json-structure/aviationweather/aviationweather-taf-structure/)
+- [Aviation Weather Center Airmet Structure](https://apis.io/json-structure/aviationweather/aviationweather-airmet-structure/)
+- [Aviation Weather Center Airport Structure](https://apis.io/json-structure/aviationweather/aviationweather-airport-structure/)
+- [Aviation Weather Center Airsigmet Structure](https://apis.io/json-structure/aviationweather/aviationweather-airsigmet-structure/)
+- [Aviation Weather Center Cwa Structure](https://apis.io/json-structure/aviationweather/aviationweather-cwa-structure/)
+- [Aviation Weather Center Gairmet Structure](https://apis.io/json-structure/aviationweather/aviationweather-gairmet-structure/)
+- [Aviation Weather Center Isigmet Structure](https://apis.io/json-structure/aviationweather/aviationweather-isigmet-structure/)
+- [Aviation Weather Center Metar Structure](https://apis.io/json-structure/aviationweather/aviationweather-metar-structure/)
+- [Aviation Weather Center Pirep Structure](https://apis.io/json-structure/aviationweather/aviationweather-pirep-structure/)
+- [Aviation Weather Center Station Structure](https://apis.io/json-structure/aviationweather/aviationweather-station-structure/)
+- [Aviation Weather Center Taf Structure](https://apis.io/json-structure/aviationweather/aviationweather-taf-structure/)
 
 #### JSON-LD (1)
 
@@ -133,26 +133,26 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Aviationweather Airmet Example](https://apis.io/examples/aviationweather/aviationweather-airmet-example/)
-- [Aviationweather Airport Example](https://apis.io/examples/aviationweather/aviationweather-airport-example/)
-- [Aviationweather Airsigmet Example](https://apis.io/examples/aviationweather/aviationweather-airsigmet-example/)
-- [Aviationweather Areafcst Example](https://apis.io/examples/aviationweather/aviationweather-areafcst-example/)
-- [Aviationweather Cwa Example](https://apis.io/examples/aviationweather/aviationweather-cwa-example/)
-- [Aviationweather Dataserver Example](https://apis.io/examples/aviationweather/aviationweather-dataserver-example/)
-- [Aviationweather Fcstdisc Example](https://apis.io/examples/aviationweather/aviationweather-fcstdisc-example/)
-- [Aviationweather Feature Example](https://apis.io/examples/aviationweather/aviationweather-feature-example/)
-- [Aviationweather Fix Example](https://apis.io/examples/aviationweather/aviationweather-fix-example/)
-- [Aviationweather Gairmet Example](https://apis.io/examples/aviationweather/aviationweather-gairmet-example/)
-- [Aviationweather Isigmet Example](https://apis.io/examples/aviationweather/aviationweather-isigmet-example/)
-- [Aviationweather Metar Example](https://apis.io/examples/aviationweather/aviationweather-metar-example/)
-- [Aviationweather Mis Example](https://apis.io/examples/aviationweather/aviationweather-mis-example/)
-- [Aviationweather Navaid Example](https://apis.io/examples/aviationweather/aviationweather-navaid-example/)
-- [Aviationweather Obstacle Example](https://apis.io/examples/aviationweather/aviationweather-obstacle-example/)
-- [Aviationweather Pirep Example](https://apis.io/examples/aviationweather/aviationweather-pirep-example/)
-- [Aviationweather Stationinfo Example](https://apis.io/examples/aviationweather/aviationweather-stationinfo-example/)
-- [Aviationweather Taf Example](https://apis.io/examples/aviationweather/aviationweather-taf-example/)
-- [Aviationweather Tcf Example](https://apis.io/examples/aviationweather/aviationweather-tcf-example/)
-- [Aviationweather Windtemp Example](https://apis.io/examples/aviationweather/aviationweather-windtemp-example/)
+- [Aviation Weather Center Airmet Example](https://apis.io/examples/aviationweather/aviationweather-airmet-example/)
+- [Aviation Weather Center Airport Example](https://apis.io/examples/aviationweather/aviationweather-airport-example/)
+- [Aviation Weather Center Airsigmet Example](https://apis.io/examples/aviationweather/aviationweather-airsigmet-example/)
+- [Aviation Weather Center Areafcst Example](https://apis.io/examples/aviationweather/aviationweather-areafcst-example/)
+- [Aviation Weather Center Cwa Example](https://apis.io/examples/aviationweather/aviationweather-cwa-example/)
+- [Aviation Weather Center Dataserver Example](https://apis.io/examples/aviationweather/aviationweather-dataserver-example/)
+- [Aviation Weather Center Fcstdisc Example](https://apis.io/examples/aviationweather/aviationweather-fcstdisc-example/)
+- [Aviation Weather Center Feature Example](https://apis.io/examples/aviationweather/aviationweather-feature-example/)
+- [Aviation Weather Center Fix Example](https://apis.io/examples/aviationweather/aviationweather-fix-example/)
+- [Aviation Weather Center Gairmet Example](https://apis.io/examples/aviationweather/aviationweather-gairmet-example/)
+- [Aviation Weather Center Isigmet Example](https://apis.io/examples/aviationweather/aviationweather-isigmet-example/)
+- [Aviation Weather Center Metar Example](https://apis.io/examples/aviationweather/aviationweather-metar-example/)
+- [Aviation Weather Center Mis Example](https://apis.io/examples/aviationweather/aviationweather-mis-example/)
+- [Aviation Weather Center Navaid Example](https://apis.io/examples/aviationweather/aviationweather-navaid-example/)
+- [Aviation Weather Center Obstacle Example](https://apis.io/examples/aviationweather/aviationweather-obstacle-example/)
+- [Aviation Weather Center Pirep Example](https://apis.io/examples/aviationweather/aviationweather-pirep-example/)
+- [Aviation Weather Center Stationinfo Example](https://apis.io/examples/aviationweather/aviationweather-stationinfo-example/)
+- [Aviation Weather Center Taf Example](https://apis.io/examples/aviationweather/aviationweather-taf-example/)
+- [Aviation Weather Center Tcf Example](https://apis.io/examples/aviationweather/aviationweather-tcf-example/)
+- [Aviation Weather Center Windtemp Example](https://apis.io/examples/aviationweather/aviationweather-windtemp-example/)
 
 #### Collections (3)
 
@@ -173,13 +173,13 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Aviationweather Domain Security](https://apis.io/security/aviationweather/aviationweather-domain-security/)
+- [Aviation Weather Center Domain Security](https://apis.io/security/aviationweather/aviationweather-domain-security/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Aviationweather Rate Limits](https://apis.io/rate-limits/aviationweather/aviationweather-rate-limits/)
+- [Aviation Weather Center Rate Limits](https://apis.io/rate-limits/aviationweather/aviationweather-rate-limits/)
 
 ## Where to find this API
 
@@ -191,7 +191,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 34.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 34.9** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -202,7 +202,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 9.5 |
 | Access clarity | 21.1 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 21.8** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -225,6 +225,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 18.6** — Government & Public Sector
 
